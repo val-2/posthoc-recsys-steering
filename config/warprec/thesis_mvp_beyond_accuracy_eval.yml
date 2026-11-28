@@ -1,0 +1,74 @@
+# Thesis MVP beyond-accuracy evaluation.
+#
+# Purpose:
+# - re-evaluate the already trained BPR checkpoint without retraining the model;
+# - extend the baseline from minimal accuracy/coverage to a beyond-accuracy view;
+# - measure popularity bias, long-tail exposure, diversity and novelty before steering.
+#
+# Why the `eval` pipeline:
+# - steering is a post-hoc, inference-time intervention;
+# - the metrics can be recomputed by loading the existing checkpoint;
+# - evaluation changes are not confounded with training changes.
+reader:
+  loading_strategy: dataset
+  data_type: transaction
+  reading_method: local
+  local_path: datasets/movielens_100k.tsv
+  rating_type: explicit
+  sep: "\t"
+  labels:
+    user_id_label: user_id
+    item_id_label: item_id
+    rating_label: rating
+    timestamp_label: timestamp
+
+writer:
+  dataset_name: ThesisMVPBeyondAccuracy
+  writing_method: local
+  # Keep thesis-owned experiment outputs outside the external WarpRec checkout.
+  local_experiment_path: experiments/warprec/thesis_mvp_beyond_accuracy_eval/
+
+splitter:
+  test_splitting:
+    strategy: temporal_holdout
+    ratio: 0.1
+
+models:
+  BPR:
+    meta:
+      load_from: experiments/warprec/thesis_mvp_artifacts/ThesisMVP/serialized/BPR_HandsomeMaskedAntelope.pth
+      save_recs: true
+    optimization:
+      device: cpu
+      num_workers: 0
+    embedding_size: 64
+    reg_weight: 0.001
+    batch_size: 2048
+    epochs: 100
+    learning_rate: 0.001
+
+evaluation:
+  top_k: [10]
+  # Accuracy guardrails + beyond-accuracy metrics aligned with the first
+  # long-tail steering hypothesis.
+  metrics:
+    - nDCG
+    - Recall
+    - HitRate
+    - APLT
+    - ARP
+    - ItemCoverage
+    - ShannonEntropy
+    - Gini
+    - EPC
+    - PopRSP
+    - PopREO
+  validation_metric: nDCG@10
+  # Full evaluation is preferable for beyond-accuracy metrics because sampled
+  # candidates can distort catalog coverage, exposure and popularity estimates.
+  strategy: full
+  save_evaluation: true
+  save_per_user: false
+
+general:
+  device: cpu

@@ -1,0 +1,14 @@
+[
+  {
+    "alpha": 0.5,
+    "alpha_neutral": false,
+    "group": "ml100k_temporal",
+    "model": "bpr",
+    "sample_seed": 20261125,
+    "seed": 42,
+    "theta": -60.0,
+    "theta_neutral": false,
+    "theta_reading": -60.0,
+    "variant": "raw"
+  }
+]

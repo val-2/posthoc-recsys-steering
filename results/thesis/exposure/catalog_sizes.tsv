@@ -1,0 +1,5 @@
+dataset	n_items	n_users
+ml100k_temporal	1610	943
+ml1m_temporal	3667	6040
+amazon_temporal	10593	24303
+lastfm_provided	4444	1878

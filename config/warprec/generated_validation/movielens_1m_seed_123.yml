@@ -1,0 +1,73 @@
+# Auto-generated thesis validation config.
+#
+# Purpose:
+# - train BPR on a seed-specific random split;
+# - save the checkpoint and the split for post-hoc steering;
+# - keep every artifact outside the external warprec dependency.
+reader:
+  loading_strategy: dataset
+  data_type: transaction
+  reading_method: local
+  local_path: datasets/movielens_1m.tsv
+  rating_type: explicit
+  sep: "\t"
+  labels:
+    user_id_label: user_id
+    item_id_label: item_id
+    rating_label: rating
+    timestamp_label: timestamp
+
+writer:
+  dataset_name: movielens_1m_seed_123
+  writing_method: local
+  local_experiment_path: experiments/warprec/multiseed_validation
+  save_split: true
+  recommendation:
+    k: 10
+    sep: "\t"
+    ext: ".tsv"
+    header: true
+    user_label: user_id
+    item_label: item_id
+    rating_label: score
+
+splitter:
+  test_splitting:
+    strategy: random_holdout
+    ratio: 0.1
+    seed: 123
+
+models:
+  BPR:
+    meta:
+      save_model: true
+      save_recs: true
+    optimization:
+      strategy: grid
+      scheduler: fifo
+      device: cpu
+      cpu_per_trial: 1
+      gpu_per_trial: 0
+      num_samples: 1
+      num_workers: 0
+      properties:
+        seed: 123
+    embedding_size: 64
+    reg_weight: 0.001
+    batch_size: 2048
+    epochs: 100
+    learning_rate: 0.001
+
+evaluation:
+  top_k: [10]
+  metrics: [nDCG, Recall, HitRate, ItemCoverage, ShannonEntropy]
+  validation_metric: nDCG@10
+  strategy: sampled
+  num_negatives: 99
+  save_evaluation: true
+  save_per_user: false
+
+general:
+  device: cpu
+  ray_verbose: 1
+  ray_address: null

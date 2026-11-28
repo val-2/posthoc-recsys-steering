@@ -1,0 +1,10 @@
+{
+  "purpose": "WarpRec fork commit used by the evaluation adapter and by scripts/thesis.",
+  "repository": "https://github.com/val-2/warprec",
+  "commit": "e5d2919b48e773d8e75682ce2040afba25d422a9",
+  "package_version": "2.2.8",
+  "upstream_repository": "https://github.com/sisinflab/warprec",
+  "upstream_commit": "be5d02b9e6a61a55cbcf0093d9a016df52c50cd8",
+  "install_requirement": "warprec[graph] @ git+https://github.com/val-2/warprec.git@e5d2919b48e773d8e75682ce2040afba25d422a9",
+  "evaluation_profile": "binary-ranking-float64-v1"
+}

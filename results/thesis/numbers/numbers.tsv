@@ -1,0 +1,424 @@
+section	quantity	value	source
+5.1	tab:esp-confronto additive_raw no-loss APLT median	1.02	summary/points.tsv
+5.1	tab:esp-confronto additive_raw no-loss cases APLT up	8	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% APLT median	4.21	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% ARP median	0.93	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% ItemCoverage median	1.21	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% Gini median	0.97	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% PopREO median	0.75	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% replaced % median	11	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% gained per replaced (median, changed cases)	0.91	summary/points.tsv
+5.1	tab:esp-confronto additive_normalized no-loss APLT median	1.01	summary/points.tsv
+5.1	tab:esp-confronto additive_normalized no-loss cases APLT up	8	summary/points.tsv
+5.1	tab:esp-confronto additive_normalized 5% APLT median	2.94	summary/points.tsv
+5.1	tab:esp-confronto additive_normalized 5% ARP median	0.94	summary/points.tsv
+5.1	tab:esp-confronto additive_normalized 5% ItemCoverage median	1.21	summary/points.tsv
+5.1	tab:esp-confronto additive_normalized 5% Gini median	0.97	summary/points.tsv
+5.1	tab:esp-confronto additive_normalized 5% PopREO median	0.87	summary/points.tsv
+5.1	tab:esp-confronto additive_normalized 5% replaced % median	10	summary/points.tsv
+5.1	tab:esp-confronto additive_normalized 5% gained per replaced (median, changed cases)	0.89	summary/points.tsv
+5.1	tab:esp-confronto angular_raw no-loss APLT median	1.00	summary/points.tsv
+5.1	tab:esp-confronto angular_raw no-loss cases APLT up	7	summary/points.tsv
+5.1	tab:esp-confronto angular_raw 5% APLT median	1.11	summary/points.tsv
+5.1	tab:esp-confronto angular_raw 5% ARP median	0.99	summary/points.tsv
+5.1	tab:esp-confronto angular_raw 5% ItemCoverage median	1.00	summary/points.tsv
+5.1	tab:esp-confronto angular_raw 5% Gini median	1.00	summary/points.tsv
+5.1	tab:esp-confronto angular_raw 5% PopREO median	1.00	summary/points.tsv
+5.1	tab:esp-confronto angular_raw 5% replaced % median	3	summary/points.tsv
+5.1	tab:esp-confronto angular_raw 5% gained per replaced (median, changed cases)	0.41	summary/points.tsv
+5.1	tab:esp-confronto angular_normalized no-loss APLT median	1.00	summary/points.tsv
+5.1	tab:esp-confronto angular_normalized no-loss cases APLT up	9	summary/points.tsv
+5.1	tab:esp-confronto angular_normalized 5% APLT median	1.06	summary/points.tsv
+5.1	tab:esp-confronto angular_normalized 5% ARP median	1.00	summary/points.tsv
+5.1	tab:esp-confronto angular_normalized 5% ItemCoverage median	1.00	summary/points.tsv
+5.1	tab:esp-confronto angular_normalized 5% Gini median	1.00	summary/points.tsv
+5.1	tab:esp-confronto angular_normalized 5% PopREO median	1.00	summary/points.tsv
+5.1	tab:esp-confronto angular_normalized 5% replaced % median	3	summary/points.tsv
+5.1	tab:esp-confronto angular_normalized 5% gained per replaced (median, changed cases)	0.18	summary/points.tsv
+5.1	tab:esp-confronto attenuation_simple no-loss APLT median	1.00	summary/points.tsv
+5.1	tab:esp-confronto attenuation_simple no-loss cases APLT up	7	summary/points.tsv
+5.1	tab:esp-confronto attenuation_simple 5% APLT median	1.60	summary/points.tsv
+5.1	tab:esp-confronto attenuation_simple 5% ARP median	0.85	summary/points.tsv
+5.1	tab:esp-confronto attenuation_simple 5% ItemCoverage median	1.15	summary/points.tsv
+5.1	tab:esp-confronto attenuation_simple 5% Gini median	0.95	summary/points.tsv
+5.1	tab:esp-confronto attenuation_simple 5% PopREO median	0.94	summary/points.tsv
+5.1	tab:esp-confronto attenuation_simple 5% replaced % median	17	summary/points.tsv
+5.1	tab:esp-confronto attenuation_simple 5% gained per replaced (median, changed cases)	0.10	summary/points.tsv
+5.1	tab:esp-confronto attenuation_norm_preserving no-loss APLT median	1.15	summary/points.tsv
+5.1	tab:esp-confronto attenuation_norm_preserving no-loss cases APLT up	11	summary/points.tsv
+5.1	tab:esp-confronto attenuation_norm_preserving 5% APLT median	1.60	summary/points.tsv
+5.1	tab:esp-confronto attenuation_norm_preserving 5% ARP median	0.86	summary/points.tsv
+5.1	tab:esp-confronto attenuation_norm_preserving 5% ItemCoverage median	1.14	summary/points.tsv
+5.1	tab:esp-confronto attenuation_norm_preserving 5% Gini median	0.94	summary/points.tsv
+5.1	tab:esp-confronto attenuation_norm_preserving 5% PopREO median	0.89	summary/points.tsv
+5.1	tab:esp-confronto attenuation_norm_preserving 5% replaced % median	22	summary/points.tsv
+5.1	tab:esp-confronto attenuation_norm_preserving 5% gained per replaced (median, changed cases)	0.14	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance no-loss APLT median	1.00	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance no-loss cases APLT up	6	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance 5% APLT median	1.72	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance 5% ARP median	0.81	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance 5% ItemCoverage median	1.17	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance 5% Gini median	0.94	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance 5% PopREO median	0.93	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance 5% replaced % median	21	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance 5% gained per replaced (median, changed cases)	0.12	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance_b no-loss APLT median	1.00	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance_b no-loss cases APLT up	7	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance_b 5% APLT median	1.61	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance_b 5% ARP median	0.85	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance_b 5% ItemCoverage median	1.15	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance_b 5% Gini median	0.95	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance_b 5% PopREO median	0.94	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance_b 5% replaced % median	17	summary/points.tsv
+5.1	tab:esp-confronto attenuation_covariance_b 5% gained per replaced (median, changed cases)	0.10	summary/points.tsv
+5.1	tab:esp-confronto mmr no-loss APLT median	1.00	summary/points.tsv
+5.1	tab:esp-confronto mmr no-loss cases APLT up	4	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% APLT median	1.25	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% ARP median	0.94	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% ItemCoverage median	1.06	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% Gini median	0.99	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% PopREO median	1.00	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% replaced % median	19	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% gained per replaced (median, changed cases)	0.06	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary no-loss APLT median	1.08	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary no-loss cases APLT up	10	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% APLT median	3.06	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% ARP median	0.95	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% ItemCoverage median	1.17	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% Gini median	0.97	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% PopREO median	0.87	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% replaced % median	6	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% gained per replaced (median, changed cases)	1.00	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth no-loss APLT median	1.17	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth no-loss cases APLT up	9	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% APLT median	4.36	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% ARP median	0.93	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% ItemCoverage median	1.24	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% Gini median	0.96	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% PopREO median	0.78	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% replaced % median	10	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% gained per replaced (median, changed cases)	0.99	summary/points.tsv
+5.1	tab:esp-confronto residual no-loss APLT median	1.57	summary/points.tsv
+5.1	tab:esp-confronto residual no-loss cases APLT up	15	summary/points.tsv
+5.1	tab:esp-confronto residual 5% APLT median	2.67	summary/points.tsv
+5.1	tab:esp-confronto residual 5% ARP median	0.76	summary/points.tsv
+5.1	tab:esp-confronto residual 5% ItemCoverage median	1.34	summary/points.tsv
+5.1	tab:esp-confronto residual 5% Gini median	0.90	summary/points.tsv
+5.1	tab:esp-confronto residual 5% PopREO median	0.85	summary/points.tsv
+5.1	tab:esp-confronto residual 5% replaced % median	33	summary/points.tsv
+5.1	tab:esp-confronto residual 5% gained per replaced (median, changed cases)	0.14	summary/points.tsv
+5.1	additive raw 5% APLT ratio median on ml100k_temporal	5.82	summary/points.tsv
+5.1	additive raw no-loss APLT ratio max on ml100k_temporal	2.76	summary/points.tsv
+5.1	additive raw 5% APLT ratio median on ml1m_temporal	6.26	summary/points.tsv
+5.1	additive raw no-loss APLT ratio max on ml1m_temporal	1.58	summary/points.tsv
+5.1	additive raw 5% APLT ratio median on amazon_temporal	3.18	summary/points.tsv
+5.1	additive raw no-loss APLT ratio max on amazon_temporal	1.00	summary/points.tsv
+5.1	additive raw 5% APLT ratio median on lastfm_provided	3.20	summary/points.tsv
+5.1	additive raw no-loss APLT ratio max on lastfm_provided	1.10	summary/points.tsv
+5.1	additive raw 5%: APLT ratio median, datasets other than MovieLens 100K	3.53	summary/points.tsv
+5.1	additive raw: first alpha with >=5% nDCG loss, per case (MovieLens 1M)	ml1m_temporal/bpr=0.5; ml1m_temporal/lightgcn=0.5; ml1m_temporal/lightgcn_softmax=0.8; ml1m_temporal/mf_softmax=0.6	curves/curves_means.tsv
+5.1	additive normalized 5% APLT ratio ml1m_temporal/lightgcn	2.834	summary/points.tsv
+5.1	additive normalized 5% APLT ratio ml1m_temporal/lightgcn_softmax	1.000	summary/points.tsv
+5.1	additive raw raises APLT (5% point above base), cases	16	summary/points.tsv
+5.1	5%: raw additive APLT > MMR and > xQuAD binary, cases	16	summary/points.tsv
+5.1	5%: xQuAD smooth APLT > raw additive, cases	12	summary/points.tsv
+5.1	5%: raw additive APLT >= xQuAD smooth, cases (list)	ml100k_temporal/bpr, ml100k_temporal/mf_softmax, ml1m_temporal/bpr, ml1m_temporal/lightgcn	summary/points.tsv
+5.1	5%: both angular variants below raw additive, cases	16	summary/points.tsv
+5.1	angular raw: cases where no angle replaces >5% of items	8 (ml1m_temporal/lightgcn, ml1m_temporal/lightgcn_softmax)	curves/curves_means.tsv
+5.1	angular_raw 5% APLT ratio median on MovieLens 1M	2.18	summary/points.tsv
+5.1	angular_normalized 5% APLT ratio median on MovieLens 1M	2.17	summary/points.tsv
+5.1	additive raw 5%: ARP improved, cases	16	summary/points.tsv
+5.1	additive raw 5%: ItemCoverage improved, cases	16	summary/points.tsv
+5.1	additive raw 5%: Gini improved, cases	16	summary/points.tsv
+5.1	additive raw 5%: PopREO improved, cases	13	summary/points.tsv
+5.1	additive raw 5% PopREO ratio on MovieLens 1M (per model)	bpr=0.632, mf_softmax=0.671, lightgcn=0.674, lightgcn_softmax=0.684	summary/points.tsv
+5.1	residual no-loss: cases APLT up	15	summary/points.tsv
+5.1	residual no-loss: cases without APLT gain (list)	ml1m_temporal/lightgcn_softmax	summary/points.tsv
+5.1	norm-preserving no-loss: cases APLT up	11	summary/points.tsv
+5.1	xQuAD smooth 5%: APLT ratio median	4.36	summary/points.tsv
+5.1	residual 5%: ARP / Cov / Gini medians	0.756 / 1.344 / 0.898	summary/points.tsv
+5.1	5%: method with best median ARP	residual	summary/points.tsv
+5.1	5%: method with best median ItemCoverage	residual	summary/points.tsv
+5.1	5%: method with best median Gini	residual	summary/points.tsv
+5.1	5%: method with best median APLT	xquad_smooth	summary/points.tsv
+5.1	5%: method with best median PopREO	additive_raw	summary/points.tsv
+5.1	MovieLens 1M: methods whose last grid value replaces <5% of the items	mf_softmax/mmr (0.0%); lightgcn_softmax/mmr (0.0%); lightgcn/mmr (0.0%); bpr/mmr (0.0%); lightgcn_softmax/additive_normalized (1.4%); lightgcn_softmax/angular_normalized (1.3%); lightgcn_softmax/angular_raw (1.3%); lightgcn/angular_raw (3.3%); lightgcn/angular_normalized (3.3%)	curves/curves_means.tsv
+5.1	MovieLens 1M: additive raw at alpha = 32, replaced % and nDCG loss %	bpr: 97%, 64%; lightgcn: 96%, 64%; lightgcn_softmax: 98%, 64%; mf_softmax: 99%, 63%	curves/curves_means.tsv
+5.1	MovieLens 1M: first grid step, max replaced % and max nDCG loss %	4.8% / 0.8%	curves/curves_means.tsv
+5.1	norm-preserving no-loss APLT ratio on MovieLens 1M (per model)	bpr=1.30, mf_softmax=1.00, lightgcn=1.00, lightgcn_softmax=1.00	summary/points.tsv
+5.1	no loss: norm-preserving APLT > MMR, cases	11	summary/points.tsv
+5.1	no loss: norm-preserving APLT > xQuAD smooth, cases	10	summary/points.tsv
+5.1	cases where all four attenuations lower APLT at every strength	amazon_temporal/lightgcn (max drop 18%); amazon_temporal/lightgcn_softmax (max drop 14%)	curves/curves_means.tsv
+5.1	norm-preserving 5% APLT ratio on MovieLens 1M (median; per model)	1.60; bpr=2.50, mf_softmax=1.78, lightgcn=1.43, lightgcn_softmax=1.00	summary/points.tsv
+5.1	5%: norm-preserving has the most exposure among the four attenuations, cases	10	summary/points.tsv
+5.1	5%: cases in which attenuation raises exposure (any variant)	14	summary/points.tsv
+5.1	5%: covariance-aware > control on b, among those cases	9	summary/points.tsv
+5.1	5%: attenuation variants x cases (where attenuation raises exposure) improving ARP	55 of 56	summary/points.tsv
+5.1	5%: attenuation variants x cases (where attenuation raises exposure) improving ItemCoverage	55 of 56	summary/points.tsv
+5.1	5%: attenuation variants x cases (where attenuation raises exposure) improving Gini	55 of 56	summary/points.tsv
+5.1	5%: attenuation variants x cases (where attenuation raises exposure) improving PopREO	54 of 56	summary/points.tsv
+5.1	5%: norm-preserving ARP < raw additive ARP, among those cases	12 of 14	summary/points.tsv
+5.1	5%: ARP ratio medians norm-preserving vs raw additive (those cases)	0.85 vs 0.93	summary/points.tsv
+5.1	MovieLens 1M additive normalized: APLT ratio range over the grid	bpr: max 28.96, min 1.00; lightgcn: max 3.76, min 1.00; lightgcn_softmax: max 1.00, min 0.03; mf_softmax: max 25.21, min 1.00	curves/curves_means.tsv
+5.1	MovieLens 1M angular_raw 5%: APLT ratio and replaced % per model	bpr=3.36 (9.0%), mf_softmax=5.59 (6.7%), lightgcn=1.00 (0.0%), lightgcn_softmax=1.00 (0.0%)	summary/points.tsv
+5.1	MovieLens 1M angular_normalized 5%: APLT ratio and replaced % per model	bpr=3.34 (9.0%), mf_softmax=5.19 (6.2%), lightgcn=1.00 (0.3%), lightgcn_softmax=1.00 (0.4%)	summary/points.tsv
+5.1	additive raw 5%: ARP and Coverage medians (less popular %, coverage %)	7% less popular, coverage +21%	summary/points.tsv
+5.2	nDCG_rule: median selected alpha over runs	0.04	selection_cohorts/selection_per_seed.tsv
+5.2	nDCG_rule: largest selected alpha	0.16	selection_cohorts/selection_per_seed.tsv
+5.2	APLT_rule: median selected alpha over runs	0.06	selection_cohorts/selection_per_seed.tsv
+5.2	APLT_rule: largest selected alpha	0.22	selection_cohorts/selection_per_seed.tsv
+5.2	runs where both rules select alpha = 0	21	selection_cohorts/selection_per_seed.tsv
+5.2	runs with alpha = 0 by case	amazon_temporal/bpr:1, amazon_temporal/mf_softmax:3, lastfm_provided/bpr:1, ml100k_temporal/bpr:1, ml100k_temporal/lightgcn_softmax:1, ml100k_temporal/mf_softmax:5, ml1m_temporal/bpr:1, ml1m_temporal/lightgcn:4, ml1m_temporal/lightgcn_softmax:4	selection_cohorts/selection_per_seed.tsv
+5.2	tab:punti-scelti MovieLens 1M bpr (alpha, nDCG %, APLT %; nDCG rule & APLT rule)	0.022 & -0.0 & +10.1 & 0.030 & -0.1 & +14.5	selection_cohorts/global_means.tsv
+5.2	tab:punti-scelti MovieLens 1M mf_softmax (alpha, nDCG %, APLT %; nDCG rule & APLT rule)	0.050 & -0.3 & +26.3 & 0.056 & -0.4 & +29.9	selection_cohorts/global_means.tsv
+5.2	tab:punti-scelti MovieLens 1M lightgcn (alpha, nDCG %, APLT %; nDCG rule & APLT rule)	0.004 & +0.1 & +1.4 & 0.004 & +0.1 & +1.4	selection_cohorts/global_means.tsv
+5.2	tab:punti-scelti MovieLens 1M lightgcn_softmax (alpha, nDCG %, APLT %; nDCG rule & APLT rule)	0.002 & -0.1 & +0.9 & 0.002 & -0.1 & +0.9	selection_cohorts/global_means.tsv
+5.2	nDCG_rule: test nDCG change range %	-0.3 .. +2.5	selection_cohorts/global_means.tsv
+5.2	nDCG_rule: max APLT increase %	68	selection_cohorts/global_means.tsv
+5.2	nDCG_rule: cases with APLT increase	15	selection_cohorts/global_means.tsv
+5.2	APLT_rule: test nDCG change range %	-0.4 .. +2.0	selection_cohorts/global_means.tsv
+5.2	APLT_rule: max APLT increase %	137	selection_cohorts/global_means.tsv
+5.2	APLT_rule: cases with APLT increase	15	selection_cohorts/global_means.tsv
+5.2	nDCG_rule: cases with nDCG increase	9	selection_cohorts/global_means.tsv
+5.2	APLT_rule: cases with nDCG increase	9	selection_cohorts/global_means.tsv
+5.2	cases with nDCG increase under both rules at once	8	selection_cohorts/global_means.tsv
+5.2	cases with a positive selected strength (any rule)	15	selection_cohorts/selection_per_seed.tsv
+5.2	niche: first decile share of the list without intervention (mean over cases, %)	57	cohort_deciles/deciles_means.tsv
+5.2	niche: first decile share of the history (mean over cases, %)	29	cohort_deciles/deciles_means.tsv
+5.2	intermediate: first decile share of the list without intervention (mean over cases, %)	82	cohort_deciles/deciles_means.tsv
+5.2	intermediate: first decile share of the history (mean over cases, %)	49	cohort_deciles/deciles_means.tsv
+5.2	mainstream: first decile share of the list without intervention (mean over cases, %)	93	cohort_deciles/deciles_means.tsv
+5.2	mainstream: first decile share of the history (mean over cases, %)	70	cohort_deciles/deciles_means.tsv
+5.2	list first decile > history first decile, all case x cohort	48 of 48	cohort_deciles/deciles_means.tsv
+5.2	nDCG_rule niche: first decile decrease, mean over cases (pp)	4.4	cohort_deciles/deciles_means.tsv
+5.2	nDCG_rule intermediate: first decile decrease, mean over cases (pp)	2.8	cohort_deciles/deciles_means.tsv
+5.2	nDCG_rule mainstream: first decile decrease, mean over cases (pp)	0.9	cohort_deciles/deciles_means.tsv
+5.2	nDCG_rule: case x cohort with first decile decrease	45	cohort_deciles/deciles_means.tsv
+5.2	nDCG_rule: first decile below history (case x cohort)	0	cohort_deciles/deciles_means.tsv
+5.2	APLT_rule niche: first decile decrease, mean over cases (pp)	6.6	cohort_deciles/deciles_means.tsv
+5.2	APLT_rule intermediate: first decile decrease, mean over cases (pp)	4.3	cohort_deciles/deciles_means.tsv
+5.2	APLT_rule mainstream: first decile decrease, mean over cases (pp)	1.4	cohort_deciles/deciles_means.tsv
+5.2	APLT_rule: case x cohort with first decile decrease	45	cohort_deciles/deciles_means.tsv
+5.2	APLT_rule: first decile below history (case x cohort)	0	cohort_deciles/deciles_means.tsv
+5.2	niche: TV without intervention, mean over cases	0.49	selection_cohorts/cohorts_means.tsv
+5.2	intermediate: TV without intervention, mean over cases	0.40	selection_cohorts/cohorts_means.tsv
+5.2	mainstream: TV without intervention, mean over cases	0.27	selection_cohorts/cohorts_means.tsv
+5.2	nDCG_rule niche: cases with TV decrease	15	selection_cohorts/cohorts_means.tsv
+5.2	nDCG_rule niche: TV reduction %, mean over cases	4.2	selection_cohorts/cohorts_means.tsv
+5.2	nDCG_rule intermediate: cases with TV decrease	15	selection_cohorts/cohorts_means.tsv
+5.2	nDCG_rule intermediate: TV reduction %, mean over cases	3.7	selection_cohorts/cohorts_means.tsv
+5.2	nDCG_rule mainstream: cases with TV decrease	15	selection_cohorts/cohorts_means.tsv
+5.2	nDCG_rule mainstream: TV reduction %, mean over cases	2.0	selection_cohorts/cohorts_means.tsv
+5.2	APLT_rule niche: cases with TV decrease	15	selection_cohorts/cohorts_means.tsv
+5.2	APLT_rule niche: TV reduction %, mean over cases	5.6	selection_cohorts/cohorts_means.tsv
+5.2	APLT_rule intermediate: cases with TV decrease	15	selection_cohorts/cohorts_means.tsv
+5.2	APLT_rule intermediate: TV reduction %, mean over cases	5.3	selection_cohorts/cohorts_means.tsv
+5.2	APLT_rule mainstream: cases with TV decrease	15	selection_cohorts/cohorts_means.tsv
+5.2	APLT_rule mainstream: TV reduction %, mean over cases	3.1	selection_cohorts/cohorts_means.tsv
+5.2	run x cohort x rule: TV decreases / same / increases	354 / 126 / 0 of 480	selection_cohorts/cohorts_per_seed.tsv
+5.2	largest TV reduction % (case, cohort, rule)	18.2 (ml100k_temporal/lightgcn/niche/APLT_rule)	selection_cohorts/cohorts_means.tsv
+5.2	tab:ndcg-gruppi nDCG_rule niche: higher / lower / mean / min / max	7 / 8 / +0.4 / -1.8 / +3.0	selection_cohorts/cohorts_means.tsv
+5.2	tab:ndcg-gruppi nDCG_rule intermediate: higher / lower / mean / min / max	11 / 4 / +0.6 / -0.4 / +2.7	selection_cohorts/cohorts_means.tsv
+5.2	tab:ndcg-gruppi nDCG_rule mainstream: higher / lower / mean / min / max	13 / 2 / +0.9 / -0.5 / +3.5	selection_cohorts/cohorts_means.tsv
+5.2	tab:ndcg-gruppi APLT_rule niche: higher / lower / mean / min / max	6 / 9 / +0.0 / -1.9 / +2.8	selection_cohorts/cohorts_means.tsv
+5.2	tab:ndcg-gruppi APLT_rule intermediate: higher / lower / mean / min / max	9 / 6 / +0.3 / -2.4 / +2.0	selection_cohorts/cohorts_means.tsv
+5.2	tab:ndcg-gruppi APLT_rule mainstream: higher / lower / mean / min / max	13 / 2 / +1.0 / -1.1 / +4.5	selection_cohorts/cohorts_means.tsv
+5.2	niche nDCG change % on MovieLens 1M, nDCG rule (per model)	bpr=-0.41, lightgcn=-0.16, lightgcn_softmax=-0.14, mf_softmax=-1.81	selection_cohorts/cohorts_means.tsv
+5.2	tab:utenti-singoli nDCG_rule niche: list changed / TV lower / TV higher / nDCG higher / nDCG lower (%)	47 / 23 / 5 / 11 / 9	user_shares/user_shares_means.tsv
+5.2	tab:utenti-singoli nDCG_rule intermediate: list changed / TV lower / TV higher / nDCG higher / nDCG lower (%)	44 / 17 / 3 / 9 / 8	user_shares/user_shares_means.tsv
+5.2	tab:utenti-singoli nDCG_rule mainstream: list changed / TV lower / TV higher / nDCG higher / nDCG lower (%)	40 / 7 / 2 / 9 / 7	user_shares/user_shares_means.tsv
+5.2	nDCG_rule: case x cohort with more users closer than further (TV)	45	user_shares/user_shares_means.tsv
+5.2	nDCG_rule niche: cases with more users nDCG higher than lower	9	user_shares/user_shares_means.tsv
+5.2	nDCG_rule intermediate: cases with more users nDCG higher than lower	9	user_shares/user_shares_means.tsv
+5.2	nDCG_rule mainstream: cases with more users nDCG higher than lower	11	user_shares/user_shares_means.tsv
+5.2	nDCG_rule: users with same nDCG, mean over case x cohort (%)	82	user_shares/user_shares_means.tsv
+5.2	tab:utenti-singoli APLT_rule niche: list changed / TV lower / TV higher / nDCG higher / nDCG lower (%)	55 / 29 / 7 / 12 / 11	user_shares/user_shares_means.tsv
+5.2	tab:utenti-singoli APLT_rule intermediate: list changed / TV lower / TV higher / nDCG higher / nDCG lower (%)	53 / 23 / 4 / 11 / 10	user_shares/user_shares_means.tsv
+5.2	tab:utenti-singoli APLT_rule mainstream: list changed / TV lower / TV higher / nDCG higher / nDCG lower (%)	48 / 11 / 2 / 10 / 9	user_shares/user_shares_means.tsv
+5.2	APLT_rule: case x cohort with more users closer than further (TV)	45	user_shares/user_shares_means.tsv
+5.2	APLT_rule niche: cases with more users nDCG higher than lower	7	user_shares/user_shares_means.tsv
+5.2	APLT_rule intermediate: cases with more users nDCG higher than lower	9	user_shares/user_shares_means.tsv
+5.2	APLT_rule mainstream: cases with more users nDCG higher than lower	12	user_shares/user_shares_means.tsv
+5.2	APLT_rule: users with same nDCG, mean over case x cohort (%)	79	user_shares/user_shares_means.tsv
+5.2	users with nDCG 0 before and after, all users (%)	59	user_shares/user_shares_means.tsv
+5.2	users with nDCG 0 before and after, MovieLens 1M (%)	61	user_shares/user_shares_means.tsv
+5.3	tab:ris-modelli-base MovieLens 1M bpr (nDCG / APLT)	0.0861 / 0.0308	curves/curves_means.tsv
+5.3	tab:ris-modelli-base MovieLens 1M mf_softmax (nDCG / APLT)	0.0824 / 0.0128	curves/curves_means.tsv
+5.3	tab:ris-modelli-base MovieLens 1M lightgcn (nDCG / APLT)	0.0851 / 0.0383	curves/curves_means.tsv
+5.3	tab:ris-modelli-base MovieLens 1M lightgcn_softmax (nDCG / APLT)	0.0814 / 0.0138	curves/curves_means.tsv
+5.3	MovieLens 1M: APLT of MF over LightGCN without intervention (BPR, softmax)	0.80, 0.93	curves/curves_means.tsv
+5.3	LightGCN gains more than MF (dataset x rule x loss), count	12 of 16	selection_cohorts/global_means.tsv
+5.3	MovieLens 1M: APLT gain % at selected points (MF-BPR, MF-softmax, LightGCN-BPR, LightGCN-softmax) per rule	APLT_rule: 14.5, 29.9, 1.4, 0.9; nDCG_rule: 10.1, 26.3, 1.4, 0.9	selection_cohorts/global_means.tsv
+5.4	tab:stazionarieta MovieLens 1M best (epoch, val nDCG, angle, eps)	298 & 0.0963 & 2.3 & 0.04	stationarity/summary.tsv
+5.4	tab:stazionarieta MovieLens 1M last (epoch, val nDCG, angle, eps)	300 & 0.0962 & 2.3 & 0.04	stationarity/summary.tsv
+5.4	MovieLens 1M MF-softmax selected epochs per seed	295, 300, 295, 300, 300	stationarity/per_seed.tsv
+5.4	MovieLens 1M: sine of the selected-checkpoint angle (% of the step that is orthogonal)	4	stationarity/summary.tsv
+5.4	tab:r0-sostituiti MovieLens 1M (angle; replaced at 0.1, 0.2, 0.4, 0.8)	2.3 & 0.4 & 0.6 & 1.1 & 1.6	list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: cases where R0 and R1 both replace <15%	11	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R2 and R3 replaced % range	17 .. 46	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	MovieLens 1M: replaced % at alpha 0.2 (R0/R1/R2/R3)	bpr: 19/12/37/41; lightgcn: 40/46/46/43; lightgcn_softmax: 7/11/30/34; mf_softmax: 1/6/28/30	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.8: R1 nDCG > R0 nDCG, cases	16	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.8: R1 APLT < R0 APLT, cases	15	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	R0: cases with no alpha raising APLT without lowering nDCG (mean curve)	6	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	R1: cases with no alpha raising APLT without lowering nDCG (mean curve)	5	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	R2: cases with no alpha raising APLT without lowering nDCG (mean curve)	2	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	R3: cases with no alpha raising APLT without lowering nDCG (mean curve)	1	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R2 replaces more and higher APLT than R1, cases	15	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R2 APLT change % range	+35 .. +308	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R2 nDCG >= baseline, cases	9	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	R2: runs with an alpha raising APLT without lowering nDCG	74 of 80	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	R3: runs with an alpha raising APLT without lowering nDCG	76 of 80	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R2 and R3 both raise APLT, cases	16	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R3 APLT change % range	+41 .. +278	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R1 raises / lowers APLT, cases	9 / 7	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R3 APLT > R2 APLT, cases	13	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R3 nDCG < R2 nDCG, cases	11	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	alpha 0.2: R3 nDCG > R2 nDCG (list)	lastfm_provided/lightgcn, ml100k_temporal/bpr, ml100k_temporal/lightgcn, ml1m_temporal/lightgcn, ml1m_temporal/mf_softmax	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	MovieLens 1M at alpha 0.2: nDCG % / APLT % for R0, R1, R2, R3	bpr: R0 -7.2/+66, R1 +2.1/-1, R2 -8.9/+257, R3 -10.6/+243; mf_softmax: R0 +0.1/+1, R1 +1.6/-10, R2 -5.0/+221, R3 -3.9/+184; lightgcn: R0 -14.8/+152, R1 -16.4/+170, R2 -16.6/+173, R3 -14.1/+186; lightgcn_softmax: R0 +0.1/-18, R1 +2.2/-35, R2 -4.4/+176, R3 -5.7/+177	dense_grid/curves_per_seed.tsv, list_changes/replaced_per_seed.tsv
+5.4	TV without intervention, range over cases	0.31 .. 0.47	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.1: R2 and R3 lower TV, cases	16	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.1: R2 and R3 lower TV, runs	80 of 80	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.2: R2 and R3 lower TV, cases	16	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.2: R2 and R3 lower TV, runs	80 of 80	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.2: TV reduction % range (R2, R3)	4 .. 20	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.2: mean TV reduction % R0	5.2	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.2: mean TV reduction % R1	3.1	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.2: mean TV reduction % R2	11.3	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.2: mean TV reduction % R3	12.4	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.2 niche: R2 and R3 lower TV, cases	16	calibration_tv/tv_cohorts_means.tsv
+5.4	alpha 0.2 niche: mean TV reduction % (R2, R3)	11.0, 11.2	calibration_tv/tv_cohorts_means.tsv
+5.4	alpha 0.2 intermediate: R2 and R3 lower TV, cases	16	calibration_tv/tv_cohorts_means.tsv
+5.4	alpha 0.2 intermediate: mean TV reduction % (R2, R3)	13.0, 14.6	calibration_tv/tv_cohorts_means.tsv
+5.4	alpha 0.2 mainstream: R2 and R3 lower TV, cases	16	calibration_tv/tv_cohorts_means.tsv
+5.4	alpha 0.2 mainstream: mean TV reduction % (R2, R3)	9.1, 10.9	calibration_tv/tv_cohorts_means.tsv
+5.4	alpha 0.2: R2 TV < R1 TV, cases	13	calibration_tv/tv_per_seed.tsv
+5.4	R1 raises TV at every positive alpha (cases)	ml100k_temporal/lightgcn_softmax, ml100k_temporal/mf_softmax, ml1m_temporal/bpr, ml1m_temporal/lightgcn_softmax, ml1m_temporal/mf_softmax	calibration_tv/tv_per_seed.tsv
+5.4	R2: alpha of the TV minimum, range	0.14 .. 0.62	calibration_tv/tv_per_seed.tsv
+5.4	R2: TV reduction at the minimum, range %	5 .. 20	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.8: R2 TV above baseline, cases	10	calibration_tv/tv_per_seed.tsv
+5.4	R3: alpha of the TV minimum, range	0.14 .. 0.54	calibration_tv/tv_per_seed.tsv
+5.4	R3: TV reduction at the minimum, range %	5 .. 19	calibration_tv/tv_per_seed.tsv
+5.4	alpha 0.8: R3 TV above baseline, cases	13	calibration_tv/tv_per_seed.tsv
+5.4	R3 minimum at smaller alpha than R2, cases	11	calibration_tv/tv_per_seed.tsv
+5.4	MovieLens 1M: R3 TV minimum (alpha, reduction %)	bpr: 0.16, 16.9; lightgcn: 0.16, 16.7; lightgcn_softmax: 0.26, 16.2; mf_softmax: 0.24, 15.9	calibration_tv/tv_per_seed.tsv
+5.4	tab:temperatura-effettiva MovieLens 1M bpr (tau, median tau_u, eff. cand. tau, tau_u)	1 & 0.52 & 134 & 49	personal_temperature/temperature_means.tsv
+5.4	tab:temperatura-effettiva MovieLens 1M lightgcn (tau, median tau_u, eff. cand. tau, tau_u)	0.5 & 0.78 & 11 & 33	personal_temperature/temperature_means.tsv
+5.4	tab:temperatura-effettiva MovieLens 1M lightgcn_softmax (tau, median tau_u, eff. cand. tau, tau_u)	0.5 & 0.28 & 120 & 43	personal_temperature/temperature_means.tsv
+5.4	tab:temperatura-effettiva MovieLens 1M mf_softmax (tau, median tau_u, eff. cand. tau, tau_u)	1 & 0.47 & 142 & 49	personal_temperature/temperature_means.tsv
+5.4	effective candidates with tau, range	1.5 .. 142	personal_temperature/temperature_means.tsv
+5.4	effective candidates with tau_u, range	22 .. 64	personal_temperature/temperature_means.tsv
+5.4	cases with median tau_u between 0.5 and 0.76 times tau	11	personal_temperature/temperature_means.tsv
+5.4	cases with median tau_u > tau (list)	lastfm_provided/lightgcn, ml100k_temporal/bpr, ml100k_temporal/lightgcn, ml1m_temporal/lightgcn	personal_temperature/temperature_means.tsv
+5.4	cases where the floor sigma_min binds (share > 0)	ml100k_temporal/lightgcn_softmax 20%	personal_temperature/temperature_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=0.5: median APLT ratio	1.23	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=0.5: cases above t=1	2	temperature/curves_means.tsv
+5.4	C no loss t=0.5: cases raising APLT	14	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=1: median APLT ratio	1.57	temperature/curves_means.tsv
+5.4	C no loss t=1: cases raising APLT	15	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=1.5: median APLT ratio	1.98	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=1.5: cases above t=1	12	temperature/curves_means.tsv
+5.4	C no loss t=1.5: cases raising APLT	15	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=2: median APLT ratio	2.09	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=2: cases above t=1	10	temperature/curves_means.tsv
+5.4	C no loss t=2: cases raising APLT	14	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=2.5: median APLT ratio	1.96	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=2.5: cases above t=1	10	temperature/curves_means.tsv
+5.4	C no loss t=2.5: cases raising APLT	13	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=3: median APLT ratio	1.88	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=3: cases above t=1	10	temperature/curves_means.tsv
+5.4	C no loss t=3: cases raising APLT	13	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=4: median APLT ratio	1.93	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=4: cases above t=1	10	temperature/curves_means.tsv
+5.4	C no loss t=4: cases raising APLT	13	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=uniform: median APLT ratio	1.99	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore no loss t=uniform: cases above t=1	8	temperature/curves_means.tsv
+5.4	C no loss t=uniform: cases raising APLT	12	temperature/curves_means.tsv
+5.4	C no loss: max reading points at the end of the grid (t>=2, uniform)	4	temperature/curves_means.tsv
+5.4	C no loss: t=0.5 below t=1, cases	13	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=0.5: median APLT ratio	1.73	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=0.5: cases above t=1	0	temperature/curves_means.tsv
+5.4	C 5% t=0.5: cases raising APLT	16	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=1: median APLT ratio	2.67	temperature/curves_means.tsv
+5.4	C 5% t=1: cases raising APLT	16	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=1.5: median APLT ratio	3.11	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=1.5: cases above t=1	16	temperature/curves_means.tsv
+5.4	C 5% t=1.5: cases raising APLT	16	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=2: median APLT ratio	3.02	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=2: cases above t=1	13	temperature/curves_means.tsv
+5.4	C 5% t=2: cases raising APLT	16	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=2.5: median APLT ratio	3.07	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=2.5: cases above t=1	12	temperature/curves_means.tsv
+5.4	C 5% t=2.5: cases raising APLT	16	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=3: median APLT ratio	3.00	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=3: cases above t=1	12	temperature/curves_means.tsv
+5.4	C 5% t=3: cases raising APLT	16	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=4: median APLT ratio	2.98	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=4: cases above t=1	11	temperature/curves_means.tsv
+5.4	C 5% t=4: cases raising APLT	16	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=uniform: median APLT ratio	2.39	temperature/curves_means.tsv
+5.4	tab:temperatura-moltiplicatore 5% t=uniform: cases above t=1	10	temperature/curves_means.tsv
+5.4	C 5% t=uniform: cases raising APLT	16	temperature/curves_means.tsv
+5.4	C 5%: max reading points at the end of the grid (t>=2, uniform)	7	temperature/curves_means.tsv
+5.4	C 5%: t=0.5 below t=1, cases	16	temperature/curves_means.tsv
+5.4	C alpha 0.4: t=0.5 replaces >50%, cases	16	temperature/curves_means.tsv
+5.4	C alpha 0.4: uniform replaces <1/3, cases	12	temperature/curves_means.tsv
+5.4	tab:controlli-direzione no loss residual: median APLT ratio	1.57	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss residual: raised	15	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss history: median APLT ratio	1.00	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss history: raised	3	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss history: above residual	0	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss neg_candidates: median APLT ratio	1.19	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss neg_candidates: raised	11	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss neg_candidates: above residual	2	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss history_catalog: median APLT ratio	1.00	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss history_catalog: raised	0	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss history_catalog: above residual	0	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss permuted: median APLT ratio	1.00	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss permuted: raised	6	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss permuted: above residual	0	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss mean_history: median APLT ratio	1.00	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss mean_history: raised	7	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione no loss mean_history: above residual	0	direction_controls/curves_means.tsv
+5.4	D no loss: residual > -m_u, cases	13	direction_controls/curves_means.tsv
+5.4	D no loss: residual > permuted and > mean history, cases	15	direction_controls/curves_means.tsv
+5.4	D no loss: permuted < -m_u, cases	11	direction_controls/curves_means.tsv
+5.4	D no loss: residual is the only direction raising APLT in every case	none	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% residual: median APLT ratio	2.67	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% residual: raised	16	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% history: median APLT ratio	1.00	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% history: raised	4	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% history: above residual	0	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% neg_candidates: median APLT ratio	2.43	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% neg_candidates: raised	16	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% neg_candidates: above residual	5	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% history_catalog: median APLT ratio	1.00	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% history_catalog: raised	0	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% history_catalog: above residual	0	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% permuted: median APLT ratio	1.00	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% permuted: raised	7	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% permuted: above residual	0	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% mean_history: median APLT ratio	1.02	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% mean_history: raised	9	direction_controls/curves_means.tsv
+5.4	tab:controlli-direzione 5% mean_history: above residual	0	direction_controls/curves_means.tsv
+5.4	D 5%: residual > -m_u, cases	11	direction_controls/curves_means.tsv
+5.4	D 5%: residual > permuted and > mean history, cases	16	direction_controls/curves_means.tsv
+5.4	D 5%: permuted < -m_u, cases	16	direction_controls/curves_means.tsv
+5.4	D 5%: residual is the only direction raising APLT in every case	neg_candidates, residual	direction_controls/curves_means.tsv
+5.4	D alpha 0.8: max replaced % for h_u and h_u - q	45	direction_controls/curves_means.tsv
+5.4	D alpha 0.8: min replaced % for the residual	68	direction_controls/curves_means.tsv
+5.4	MovieLens 1M: direction with the largest nDCG increase (max over alpha) per model	bpr: history_catalog +2.2%; lightgcn: history_catalog +2.4%; lightgcn_softmax: history_catalog +2.2%; mf_softmax: history_catalog +3.2%	direction_controls/curves_means.tsv
+5.4	E no loss: median APLT ratio 500 vs 200	1.44 vs 1.57	candidates/curves_means.tsv
+5.4	E no loss: 500 above 200, cases	9	candidates/curves_means.tsv
+5.4	E no loss: cases raising APLT with 200 and with 500	14	candidates/curves_means.tsv
+5.4	E 5%: median APLT ratio 500 vs 200	2.76 vs 2.67	candidates/curves_means.tsv
+5.4	E 5%: 500 above 200, cases	11	candidates/curves_means.tsv
+5.4	E 5%: cases raising APLT with 200 and with 500	16	candidates/curves_means.tsv
+5.1	tab:esp-angolare-assi MovieLens 1M bpr (raw b1, b2; normalized b1, b2)	0.99 & 0.04 & 0.99 & 0.04	angular_plane/axes_means.tsv
+5.1	tab:esp-angolare-assi MovieLens 1M mf_softmax (raw b1, b2; normalized b1, b2)	1.00 & 0.05 & 1.00 & 0.04	angular_plane/axes_means.tsv
+5.1	tab:esp-angolare-assi MovieLens 1M lightgcn (raw b1, b2; normalized b1, b2)	0.99 & 0.05 & 0.99 & 0.03	angular_plane/axes_means.tsv
+5.1	tab:esp-angolare-assi MovieLens 1M lightgcn_softmax (raw b1, b2; normalized b1, b2)	1.00 & 0.06 & 1.00 & 0.02	angular_plane/axes_means.tsv
+5.1	angular plane: b1 Spearman range	0.51 .. 1.00	angular_plane/axes_means.tsv
+5.1	angular plane: max |Spearman b2|	0.17	angular_plane/axes_means.tsv
+5.1	angular plane: min share with dc1 > 0 at +-30 (all cases, both variants)	0.33	angular_plane/axes_means.tsv
+5.1	angular plane: min share with dc1 < 0 at +-30 (all cases, both variants)	0.22	angular_plane/axes_means.tsv
+5.1	G MovieLens 1M: Spearman norm / direction per model	bpr: rho norm 0.45, rho direction 0.99, gap share of norm -4.9%, |mu_H-mu_T| hat 0.746; mf_softmax: rho norm 0.48, rho direction 1.00, gap share of norm 1.9%, |mu_H-mu_T| hat 0.992; lightgcn: rho norm 0.97, rho direction 0.99, gap share of norm 14.6%, |mu_H-mu_T| hat 0.534; lightgcn_softmax: rho norm 0.95, rho direction 0.97, gap share of norm 37.8%, |mu_H-mu_T| hat 0.755	norm_direction/cases_with_aplt.tsv

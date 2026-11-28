@@ -1,0 +1,18 @@
+{
+  "profile": "binary-ranking-float64-v1",
+  "purpose": "Reference for new WarpRec evaluations, separate from historical float32 replay contracts.",
+  "metrics": ["nDCG_binary", "APLT", "ARP", "ItemCoverage", "Gini", "PopREO"],
+  "metric_arithmetic": "float64 for the six metrics; integer counts are exact for the verified catalogue sizes",
+  "user_aggregation": "float64 mean of defined per-user values; global metrics evaluated directly",
+  "proxy_missing_policy": "unavailable",
+  "proxy_upstream_default": "zero",
+  "popularity": "Raw distinct user-item train counts from the full training population",
+  "popularity_partition": "Explicit frozen partition for historical inputs; stable count/item-index tie rule otherwise",
+  "binary_relevance": "Every positive target interaction is relevant; graded nDCG is outside this profile",
+  "partial_lists": "Accuracy uses the original ideal gain; ARP/APLT use actual length and exclude undefined empty-list means",
+  "selection": "Saved alphas stay frozen; this contract does not authorize reselection or training",
+  "conformance_tolerances": {"rtol": 1e-12, "atol": 1e-12},
+  "historical_replay_tolerances_unchanged": {"rtol": 1e-7, "atol": 1e-10},
+  "historical_failed_replays_remain_failed": true,
+  "historical_outputs_replaced": false
+}

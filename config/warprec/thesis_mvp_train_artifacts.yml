@@ -1,0 +1,73 @@
+# Thesis MVP artifact run.
+#
+# Purpose:
+# - use the `train` pipeline instead of `design` to persist results,
+#   splits, top-10 recommendations and the model checkpoint;
+# - keep the same BPR setup as the MVP baseline;
+# - produce the user/item embeddings used by the first post-hoc
+#   item-steering experiment.
+reader:
+  loading_strategy: dataset
+  data_type: transaction
+  reading_method: local
+  local_path: datasets/movielens_100k.tsv
+  rating_type: explicit
+  sep: "\t"
+  labels:
+    user_id_label: user_id
+    item_id_label: item_id
+    rating_label: rating
+    timestamp_label: timestamp
+
+writer:
+  dataset_name: ThesisMVP
+  writing_method: local
+  # Keep thesis-owned experiment outputs outside the external WarpRec checkout.
+  local_experiment_path: experiments/warprec/thesis_mvp_artifacts/
+  save_split: true
+  recommendation:
+    k: 10
+    sep: "\t"
+    ext: ".tsv"
+    header: true
+    user_label: user_id
+    item_label: item_id
+    rating_label: score
+
+splitter:
+  test_splitting:
+    strategy: temporal_holdout
+    ratio: 0.1
+
+models:
+  BPR:
+    meta:
+      save_model: true
+      save_recs: true
+    optimization:
+      strategy: grid
+      scheduler: fifo
+      device: cpu
+      cpu_per_trial: 1
+      gpu_per_trial: 0
+      num_samples: 1
+      num_workers: 0
+    embedding_size: 64
+    reg_weight: 0.001
+    batch_size: 2048
+    epochs: 100
+    learning_rate: 0.001
+
+evaluation:
+  top_k: [10]
+  metrics: [nDCG, Recall, HitRate, ItemCoverage, ShannonEntropy]
+  validation_metric: nDCG@10
+  strategy: sampled
+  num_negatives: 99
+  save_evaluation: true
+  save_per_user: false
+
+general:
+  device: cpu
+  ray_verbose: 1
+  ray_address: null
