@@ -80,6 +80,13 @@ def check_selection(root, group):
     return chosen["index"]
 
 
+def fit_folder(root, group, name, receipt):
+    """Folder of one fit: fits/<dataset>/<fit>/ as run_popdcl_corrected writes it, or the archived copy
+    of a run made in another workspace (runtime/workspace/<receipt path>)."""
+    direct = root / "fits" / group / name
+    return direct if (direct / "best.pt").exists() else root / "runtime/workspace" / receipt["row"]["path"]
+
+
 @torch.no_grad()
 def evaluate(context, task):
     from warprec.data.dataset import Dataset
@@ -110,7 +117,7 @@ def evaluate(context, task):
     for seed in SEEDS:
         name = f"t{index:02d}_s{seed}"
         receipt = C.read_json(root / "fits" / group / name / "complete.json")
-        fit = root / "runtime/workspace" / receipt["row"]["path"]
+        fit = fit_folder(root, group, name, receipt)
         workspace = fit.parents[2]  # training workspace: fits/<dataset>/<fit>, analysis/<dataset>/s<seed>
         path = fit / "best.pt"
         digest = C.sha(path)

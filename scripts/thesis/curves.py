@@ -26,11 +26,14 @@ import torch
 
 from scripts.thesis import cases as C
 
-# run_mmr_baseline and run_xquad_baseline import plotly only for their interactive figures; the
-# WarpRec environment has no plotly, so empty placeholder modules stand in. No plotting code runs.
-for _name in ("plotly", "plotly.graph_objects", "plotly.subplots"):
-    sys.modules.setdefault(_name, types.ModuleType(_name))
-if not hasattr(sys.modules["plotly.subplots"], "make_subplots"):
+# run_mmr_baseline and run_xquad_baseline import plotly only for their interactive figures. Without
+# plotly installed, empty placeholder modules stand in; no plotting code runs here.
+try:
+    import plotly.graph_objects  # noqa: F401
+    import plotly.subplots  # noqa: F401
+except ImportError:
+    for _name in ("plotly", "plotly.graph_objects", "plotly.subplots"):
+        sys.modules[_name] = types.ModuleType(_name)
     sys.modules["plotly.subplots"].make_subplots = None
 from scripts.steering import item_steering_mvp as steering  # noqa: E402
 from scripts.steering import run_covariance_aware_attenuation as covariance  # noqa: E402

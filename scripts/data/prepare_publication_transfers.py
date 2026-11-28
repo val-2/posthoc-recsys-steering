@@ -66,6 +66,18 @@ def save_case(name, dataset, split, frames, source_metadata):
     return out
 
 
+LASTFM_URL = "https://raw.githubusercontent.com/gusye1234/LightGCN-PyTorch/master/data/lastfm/"
+
+
+def provenance(raw):
+    """The saved provenance.json, or the same record built from data1.txt and test1.txt."""
+    path = raw / "provenance.json"
+    if path.exists():
+        return json.loads(path.read_text())
+    return [{"name": name, "url": LASTFM_URL + name, "sha256": old.digest(raw / name),
+             "bytes": (raw / name).stat().st_size} for name in ("data1.txt", "test1.txt")]
+
+
 def main():
     raw = old.ROOT / "datasets/raw/lastfm_lightgcn"
     train = pd.read_csv(
@@ -97,7 +109,7 @@ def main():
         "provided_test_random_validation",
         {"train": pd.concat(tr), "validation": pd.concat(va), "test": test},
         {
-            "provenance": json.loads((raw / "provenance.json").read_text()),
+            "provenance": provenance(raw),
             "timestamp_available": False,
             "official_loader": "https://github.com/gusye1234/LightGCN-PyTorch/blob/master/code/dataloader.py",
         },
