@@ -1,13 +1,13 @@
 section	quantity	value	source
 5.1	tab:esp-confronto additive_raw no-loss APLT median	1.02	summary/points.tsv
 5.1	tab:esp-confronto additive_raw no-loss cases APLT up	8	summary/points.tsv
-5.1	tab:esp-confronto additive_raw 5% APLT median	4.21	summary/points.tsv
-5.1	tab:esp-confronto additive_raw 5% ARP median	0.93	summary/points.tsv
-5.1	tab:esp-confronto additive_raw 5% ItemCoverage median	1.21	summary/points.tsv
-5.1	tab:esp-confronto additive_raw 5% Gini median	0.97	summary/points.tsv
-5.1	tab:esp-confronto additive_raw 5% PopREO median	0.75	summary/points.tsv
-5.1	tab:esp-confronto additive_raw 5% replaced % median	11	summary/points.tsv
-5.1	tab:esp-confronto additive_raw 5% gained per replaced (median, changed cases)	0.91	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% APLT median	5.34	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% ARP median	0.89	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% ItemCoverage median	1.24	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% Gini median	0.95	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% PopREO median	0.69	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% replaced % median	15	summary/points.tsv
+5.1	tab:esp-confronto additive_raw 5% gained per replaced (median, changed cases)	0.94	summary/points.tsv
 5.1	tab:esp-confronto additive_normalized no-loss APLT median	1.01	summary/points.tsv
 5.1	tab:esp-confronto additive_normalized no-loss cases APLT up	8	summary/points.tsv
 5.1	tab:esp-confronto additive_normalized 5% APLT median	2.94	summary/points.tsv
@@ -72,31 +72,31 @@ section	quantity	value	source
 5.1	tab:esp-confronto attenuation_covariance_b 5% replaced % median	17	summary/points.tsv
 5.1	tab:esp-confronto attenuation_covariance_b 5% gained per replaced (median, changed cases)	0.10	summary/points.tsv
 5.1	tab:esp-confronto mmr no-loss APLT median	1.00	summary/points.tsv
-5.1	tab:esp-confronto mmr no-loss cases APLT up	4	summary/points.tsv
+5.1	tab:esp-confronto mmr no-loss cases APLT up	8	summary/points.tsv
 5.1	tab:esp-confronto mmr 5% APLT median	1.25	summary/points.tsv
 5.1	tab:esp-confronto mmr 5% ARP median	0.94	summary/points.tsv
-5.1	tab:esp-confronto mmr 5% ItemCoverage median	1.06	summary/points.tsv
-5.1	tab:esp-confronto mmr 5% Gini median	0.99	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% ItemCoverage median	1.07	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% Gini median	0.98	summary/points.tsv
 5.1	tab:esp-confronto mmr 5% PopREO median	1.00	summary/points.tsv
-5.1	tab:esp-confronto mmr 5% replaced % median	19	summary/points.tsv
+5.1	tab:esp-confronto mmr 5% replaced % median	23	summary/points.tsv
 5.1	tab:esp-confronto mmr 5% gained per replaced (median, changed cases)	0.06	summary/points.tsv
 5.1	tab:esp-confronto xquad_binary no-loss APLT median	1.08	summary/points.tsv
 5.1	tab:esp-confronto xquad_binary no-loss cases APLT up	10	summary/points.tsv
-5.1	tab:esp-confronto xquad_binary 5% APLT median	3.06	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% APLT median	3.09	summary/points.tsv
 5.1	tab:esp-confronto xquad_binary 5% ARP median	0.95	summary/points.tsv
 5.1	tab:esp-confronto xquad_binary 5% ItemCoverage median	1.17	summary/points.tsv
 5.1	tab:esp-confronto xquad_binary 5% Gini median	0.97	summary/points.tsv
-5.1	tab:esp-confronto xquad_binary 5% PopREO median	0.87	summary/points.tsv
-5.1	tab:esp-confronto xquad_binary 5% replaced % median	6	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% PopREO median	0.86	summary/points.tsv
+5.1	tab:esp-confronto xquad_binary 5% replaced % median	7	summary/points.tsv
 5.1	tab:esp-confronto xquad_binary 5% gained per replaced (median, changed cases)	1.00	summary/points.tsv
 5.1	tab:esp-confronto xquad_smooth no-loss APLT median	1.17	summary/points.tsv
 5.1	tab:esp-confronto xquad_smooth no-loss cases APLT up	9	summary/points.tsv
-5.1	tab:esp-confronto xquad_smooth 5% APLT median	4.36	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% APLT median	4.85	summary/points.tsv
 5.1	tab:esp-confronto xquad_smooth 5% ARP median	0.93	summary/points.tsv
-5.1	tab:esp-confronto xquad_smooth 5% ItemCoverage median	1.24	summary/points.tsv
-5.1	tab:esp-confronto xquad_smooth 5% Gini median	0.96	summary/points.tsv
-5.1	tab:esp-confronto xquad_smooth 5% PopREO median	0.78	summary/points.tsv
-5.1	tab:esp-confronto xquad_smooth 5% replaced % median	10	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% ItemCoverage median	1.25	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% Gini median	0.95	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% PopREO median	0.75	summary/points.tsv
+5.1	tab:esp-confronto xquad_smooth 5% replaced % median	11	summary/points.tsv
 5.1	tab:esp-confronto xquad_smooth 5% gained per replaced (median, changed cases)	0.99	summary/points.tsv
 5.1	tab:esp-confronto residual no-loss APLT median	1.57	summary/points.tsv
 5.1	tab:esp-confronto residual no-loss cases APLT up	15	summary/points.tsv
@@ -107,22 +107,22 @@ section	quantity	value	source
 5.1	tab:esp-confronto residual 5% PopREO median	0.85	summary/points.tsv
 5.1	tab:esp-confronto residual 5% replaced % median	33	summary/points.tsv
 5.1	tab:esp-confronto residual 5% gained per replaced (median, changed cases)	0.14	summary/points.tsv
-5.1	additive raw 5% APLT ratio median on ml100k_temporal	5.82	summary/points.tsv
+5.1	additive raw 5% APLT ratio median on ml100k_temporal	6.13	summary/points.tsv
 5.1	additive raw no-loss APLT ratio max on ml100k_temporal	2.76	summary/points.tsv
-5.1	additive raw 5% APLT ratio median on ml1m_temporal	6.26	summary/points.tsv
+5.1	additive raw 5% APLT ratio median on ml1m_temporal	7.24	summary/points.tsv
 5.1	additive raw no-loss APLT ratio max on ml1m_temporal	1.58	summary/points.tsv
-5.1	additive raw 5% APLT ratio median on amazon_temporal	3.18	summary/points.tsv
+5.1	additive raw 5% APLT ratio median on amazon_temporal	3.43	summary/points.tsv
 5.1	additive raw no-loss APLT ratio max on amazon_temporal	1.00	summary/points.tsv
-5.1	additive raw 5% APLT ratio median on lastfm_provided	3.20	summary/points.tsv
-5.1	additive raw no-loss APLT ratio max on lastfm_provided	1.10	summary/points.tsv
-5.1	additive raw 5%: APLT ratio median, datasets other than MovieLens 100K	3.53	summary/points.tsv
-5.1	additive raw: first alpha with >=5% nDCG loss, per case (MovieLens 1M)	ml1m_temporal/bpr=0.5; ml1m_temporal/lightgcn=0.5; ml1m_temporal/lightgcn_softmax=0.8; ml1m_temporal/mf_softmax=0.6	curves/curves_means.tsv
+5.1	additive raw 5% APLT ratio median on lastfm_provided	5.34	summary/points.tsv
+5.1	additive raw no-loss APLT ratio max on lastfm_provided	1.16	summary/points.tsv
+5.1	additive raw 5%: APLT ratio median, datasets other than MovieLens 100K	4.99	summary/points.tsv
+5.1	additive raw: first alpha with >=5% nDCG loss, per case (MovieLens 1M)	ml1m_temporal/bpr=0.425; ml1m_temporal/lightgcn=0.475; ml1m_temporal/lightgcn_softmax=0.675; ml1m_temporal/mf_softmax=0.575	curves/curves_means.tsv
 5.1	additive normalized 5% APLT ratio ml1m_temporal/lightgcn	2.834	summary/points.tsv
 5.1	additive normalized 5% APLT ratio ml1m_temporal/lightgcn_softmax	1.000	summary/points.tsv
 5.1	additive raw raises APLT (5% point above base), cases	16	summary/points.tsv
 5.1	5%: raw additive APLT > MMR and > xQuAD binary, cases	16	summary/points.tsv
-5.1	5%: xQuAD smooth APLT > raw additive, cases	12	summary/points.tsv
-5.1	5%: raw additive APLT >= xQuAD smooth, cases (list)	ml100k_temporal/bpr, ml100k_temporal/mf_softmax, ml1m_temporal/bpr, ml1m_temporal/lightgcn	summary/points.tsv
+5.1	5%: xQuAD smooth APLT > raw additive, cases	4	summary/points.tsv
+5.1	5%: raw additive APLT >= xQuAD smooth, cases (list)	lastfm_provided/bpr, lastfm_provided/lightgcn, lastfm_provided/lightgcn_softmax, lastfm_provided/mf_softmax, ml100k_temporal/bpr, ml100k_temporal/lightgcn, ml100k_temporal/lightgcn_softmax, ml100k_temporal/mf_softmax, ml1m_temporal/bpr, ml1m_temporal/lightgcn, ml1m_temporal/lightgcn_softmax, ml1m_temporal/mf_softmax	summary/points.tsv
 5.1	5%: both angular variants below raw additive, cases	16	summary/points.tsv
 5.1	angular raw: cases where no angle replaces >5% of items	8 (ml1m_temporal/lightgcn, ml1m_temporal/lightgcn_softmax)	curves/curves_means.tsv
 5.1	angular_raw 5% APLT ratio median on MovieLens 1M	2.18	summary/points.tsv
@@ -130,19 +130,19 @@ section	quantity	value	source
 5.1	additive raw 5%: ARP improved, cases	16	summary/points.tsv
 5.1	additive raw 5%: ItemCoverage improved, cases	16	summary/points.tsv
 5.1	additive raw 5%: Gini improved, cases	16	summary/points.tsv
-5.1	additive raw 5%: PopREO improved, cases	13	summary/points.tsv
-5.1	additive raw 5% PopREO ratio on MovieLens 1M (per model)	bpr=0.632, mf_softmax=0.671, lightgcn=0.674, lightgcn_softmax=0.684	summary/points.tsv
+5.1	additive raw 5%: PopREO improved, cases	14	summary/points.tsv
+5.1	additive raw 5% PopREO ratio on MovieLens 1M (per model)	bpr=0.632, mf_softmax=0.576, lightgcn=0.606, lightgcn_softmax=0.593	summary/points.tsv
 5.1	residual no-loss: cases APLT up	15	summary/points.tsv
 5.1	residual no-loss: cases without APLT gain (list)	ml1m_temporal/lightgcn_softmax	summary/points.tsv
 5.1	norm-preserving no-loss: cases APLT up	11	summary/points.tsv
-5.1	xQuAD smooth 5%: APLT ratio median	4.36	summary/points.tsv
+5.1	xQuAD smooth 5%: APLT ratio median	4.85	summary/points.tsv
 5.1	residual 5%: ARP / Cov / Gini medians	0.756 / 1.344 / 0.898	summary/points.tsv
 5.1	5%: method with best median ARP	residual	summary/points.tsv
 5.1	5%: method with best median ItemCoverage	residual	summary/points.tsv
 5.1	5%: method with best median Gini	residual	summary/points.tsv
-5.1	5%: method with best median APLT	xquad_smooth	summary/points.tsv
+5.1	5%: method with best median APLT	additive_raw	summary/points.tsv
 5.1	5%: method with best median PopREO	additive_raw	summary/points.tsv
-5.1	MovieLens 1M: methods whose last grid value replaces <5% of the items	mf_softmax/mmr (0.0%); lightgcn_softmax/mmr (0.0%); lightgcn/mmr (0.0%); bpr/mmr (0.0%); lightgcn_softmax/additive_normalized (1.4%); lightgcn_softmax/angular_normalized (1.3%); lightgcn_softmax/angular_raw (1.3%); lightgcn/angular_raw (3.3%); lightgcn/angular_normalized (3.3%)	curves/curves_means.tsv
+5.1	MovieLens 1M: methods whose last grid value replaces <5% of the items	mf_softmax/mmr (0.0%); lightgcn/mmr (0.0%); bpr/mmr (0.0%); lightgcn_softmax/mmr (0.0%); lightgcn_softmax/additive_normalized (1.4%); lightgcn_softmax/angular_normalized (1.3%); lightgcn/angular_raw (3.3%); lightgcn/angular_normalized (3.3%); lightgcn_softmax/angular_raw (1.3%)	curves/curves_means.tsv
 5.1	MovieLens 1M: additive raw at alpha = 32, replaced % and nDCG loss %	bpr: 97%, 64%; lightgcn: 96%, 64%; lightgcn_softmax: 98%, 64%; mf_softmax: 99%, 63%	curves/curves_means.tsv
 5.1	MovieLens 1M: first grid step, max replaced % and max nDCG loss %	4.8% / 0.8%	curves/curves_means.tsv
 5.1	norm-preserving no-loss APLT ratio on MovieLens 1M (per model)	bpr=1.30, mf_softmax=1.00, lightgcn=1.00, lightgcn_softmax=1.00	summary/points.tsv
@@ -157,12 +157,12 @@ section	quantity	value	source
 5.1	5%: attenuation variants x cases (where attenuation raises exposure) improving ItemCoverage	55 of 56	summary/points.tsv
 5.1	5%: attenuation variants x cases (where attenuation raises exposure) improving Gini	55 of 56	summary/points.tsv
 5.1	5%: attenuation variants x cases (where attenuation raises exposure) improving PopREO	54 of 56	summary/points.tsv
-5.1	5%: norm-preserving ARP < raw additive ARP, among those cases	12 of 14	summary/points.tsv
-5.1	5%: ARP ratio medians norm-preserving vs raw additive (those cases)	0.85 vs 0.93	summary/points.tsv
+5.1	5%: norm-preserving ARP < raw additive ARP, among those cases	10 of 14	summary/points.tsv
+5.1	5%: ARP ratio medians norm-preserving vs raw additive (those cases)	0.85 vs 0.89	summary/points.tsv
 5.1	MovieLens 1M additive normalized: APLT ratio range over the grid	bpr: max 28.96, min 1.00; lightgcn: max 3.76, min 1.00; lightgcn_softmax: max 1.00, min 0.03; mf_softmax: max 25.21, min 1.00	curves/curves_means.tsv
 5.1	MovieLens 1M angular_raw 5%: APLT ratio and replaced % per model	bpr=3.36 (9.0%), mf_softmax=5.59 (6.7%), lightgcn=1.00 (0.0%), lightgcn_softmax=1.00 (0.0%)	summary/points.tsv
 5.1	MovieLens 1M angular_normalized 5%: APLT ratio and replaced % per model	bpr=3.34 (9.0%), mf_softmax=5.19 (6.2%), lightgcn=1.00 (0.3%), lightgcn_softmax=1.00 (0.4%)	summary/points.tsv
-5.1	additive raw 5%: ARP and Coverage medians (less popular %, coverage %)	7% less popular, coverage +21%	summary/points.tsv
+5.1	additive raw 5%: ARP and Coverage medians (less popular %, coverage %)	11% less popular, coverage +24%	summary/points.tsv
 5.2	nDCG_rule: median selected alpha over runs	0.04	selection_cohorts/selection_per_seed.tsv
 5.2	nDCG_rule: largest selected alpha	0.16	selection_cohorts/selection_per_seed.tsv
 5.2	APLT_rule: median selected alpha over runs	0.06	selection_cohorts/selection_per_seed.tsv

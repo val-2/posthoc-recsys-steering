@@ -46,9 +46,9 @@ BLOCK = "curves"
 EPS = steering.EPS
 r = lambda x: round(x, 4)  # noqa: E731
 GRIDS = {
-    # Additive raw: 0..0.4 step 0.05, 0.5, 0.6, 0.8, 1, then the extension beyond 1.
-    "additive_raw": sorted({r(0.05 * i) for i in range(9)} | {0.5, 0.6, 0.8, 1.0})
-    + [1.25, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0, 8.0, 12.0, 16.0, 24.0, 32.0],
+    # Additive raw: 0..1 step 0.025, 1..3 step 0.05, 3..8 step 0.25, then 12, 16, 24, 32.
+    "additive_raw": sorted({r(0.025 * i) for i in range(41)} | {r(1 + 0.05 * i) for i in range(41)}
+                           | {r(3 + 0.25 * i) for i in range(21)} | {12.0, 16.0, 24.0, 32.0}),
     "additive_normalized": sorted({0.0, 0.01, 0.025, 0.05, 0.1, 0.2, 0.4, 0.8} | {r(0.25 * i) for i in range(1, 13)}),
     "angular_raw": sorted([0.0] + [float(s * d) for d in (5, 10, 15, 20, 30, 45, 60, 90, 120, 150) for s in (1, -1)] + [180.0]),
     "angular_normalized": None,
@@ -56,7 +56,8 @@ GRIDS = {
     "attenuation_norm_preserving": None,
     "attenuation_covariance": None,
     "attenuation_covariance_b": None,
-    "mmr": [r(0.1 * i) for i in range(11)],
+    # Re-ranking: 0..0.7 step 0.1 with 0.55 and 0.65, then 0.7..1 step 0.01.
+    "mmr": sorted({r(0.1 * i) for i in range(8)} | {0.55, 0.65} | {r(0.7 + 0.01 * i) for i in range(31)}),
     "xquad_binary": None,
     "xquad_smooth": None,
     "residual": list(C.RESIDUAL_GRID),

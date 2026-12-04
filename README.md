@@ -28,7 +28,7 @@ The final analyses of chapters 4 and 5 are in `scripts/thesis/`, one module per 
 | PopDCL against the four models (section 5.3) | `scripts/thesis/popdcl.py` |
 | Stationarity of MF-softmax | `scripts/thesis/stationarity.py` |
 | Audience step and its ablation A0-A4 | `scripts/exposure/` (below) |
-| Figures, tables and numbers of chapters 4 and 5 | `scripts/thesis/figures.py`, `tables.py`, `numbers.py`; steering figures with the audience step in `scripts/exposure/thesis_steering_figures.py` |
+| Figures, tables and numbers of chapters 4 and 5 | `scripts/thesis/figures.py`, `tables.py`, `numbers.py`; overview figure of RQ1 in `scripts/plots/plot_thesis_summary_rq1.py`; steering figures with the audience step in `scripts/exposure/thesis_steering_figures.py` |
 
 ## Figures, tables and numbers from the saved results
 
@@ -36,6 +36,7 @@ The final analyses of chapters 4 and 5 are in `scripts/thesis/`, one module per 
 
 ```bash
 .venv-warprec/bin/python -m scripts.thesis.figures --results results/thesis --out figures
+.venv-warprec/bin/python -m scripts.plots.plot_thesis_summary_rq1 --results results/thesis --out figures/summary_aplt_ndcg.pdf
 .venv-warprec/bin/python -m scripts.thesis.tables --results results/thesis
 .venv-warprec/bin/python -m scripts.thesis.numbers --results results/thesis --check
 .venv-warprec/bin/python -m scripts.exposure.thesis_steering_figures --study results/thesis/exposure --out figures

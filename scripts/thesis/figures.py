@@ -143,7 +143,7 @@ def tradeoff(frame, key, styles, models, path, metric="APLT", param="alpha", mar
                 ax.set_xlabel("nDCG@10")
     handles = [Line2D([], [], **{"linestyle": "-", **s}) for s in styles.values()]
     handles += [Line2D([], [], color="black", marker="o", linestyle="none", markersize=3.4), *extra_handles[0:1]]
-    labels += ["no intervention"] + list(extra_handles[1:2])
+    labels += ["base model"] + list(extra_handles[1:2])
     rows = int(np.ceil(len(handles) / legend_cols))
     fig.legend(handles, labels, loc="lower center", ncol=legend_cols, frameon=False, handlelength=1.8,
                columnspacing=1.0, bbox_to_anchor=(0.5, 0))
@@ -252,7 +252,7 @@ D_STYLES = {
     "history": dict(color="#0072B2", label_text=r"$h_u$"),
     "neg_candidates": dict(color="#D55E00", label_text=r"$-m_u$"),
     "history_catalog": dict(color="#009E73", label_text=r"$h_u - \bar q$"),
-    "permuted": dict(color="#6b6b6b", label_text=r"$h_{\pi(u)} - m_u$"),
+    "permuted": dict(color="#6b6b6b", label_text=r"$h_{\psi(u)} - m_u$"),
     "mean_history": dict(color="#E69F00", label_text=r"$\bar h - m_u$"),
 }
 E_STYLES = {
@@ -297,7 +297,7 @@ def candidates(results, out):
 
 
 # ---------------------------------------------------------------- cohorts
-BASE = ("no intervention", "black")
+BASE = ("base model", "black")
 HISTORY = ("history", "#009E73")
 # Height of the 2x4 figures: two of them, with their captions, share one float page in chapter 5.
 PANEL_HEIGHT = 3.4
@@ -351,7 +351,7 @@ def deciles(results, out, c):
     series = {"baseline": BASE, **RULES, "history": HISTORY}
     x = np.arange(1, 11)
     for group in DATASETS:
-        fig, axes = plt.subplots(4, len(DATASETS), figsize=(WIDTH, 7.6), sharex=True, sharey="row")
+        fig, axes = plt.subplots(4, len(COHORT_NAMES), figsize=(WIDTH, 6.4), sharex=True, sharey="row")
         for r, model in enumerate(MODELS):
             rows = d[d.group.eq(group) & d.model.eq(model)]
             top = 100 * rows[columns].to_numpy().max()
@@ -533,7 +533,7 @@ def r0r3_tradeoff(curves, models, path):
     handles = [Line2D([], [], color=col, marker="o", markersize=2.6) for col in R0R3_COLORS.values()]
     handles += [Line2D([], [], color="black", marker="o", linestyle="none", markersize=3.4),
                 Line2D([], [], color="grey", marker="o", markerfacecolor="white", linestyle="none", markersize=3.0)]
-    labels = list(R0R3_COLORS) + ["no intervention", r"$\alpha \in \{1, 2, 4, 8\}$"]
+    labels = list(R0R3_COLORS) + ["base model", r"$\alpha \in \{1, 2, 4, 8\}$"]
     fig.legend(handles, labels, loc="lower center", ncol=6, frameon=False, handlelength=1.6,
                columnspacing=1.0, bbox_to_anchor=(0.5, 0))
     fig.tight_layout(rect=(0, 0.07, 1, 1), h_pad=0.6, w_pad=0.4)
@@ -603,7 +603,7 @@ def r0r3_tv(tv, path):
                 ax.set_xlabel(r"$\alpha$")
     handles = [Line2D([], [], color=col) for col in R0R3_COLORS.values()]
     handles.append(Line2D([], [], color="black", linestyle=(0, (3, 2)), linewidth=0.6))
-    fig.legend(handles, list(R0R3_COLORS) + ["no intervention"], loc="lower center", ncol=5, frameon=False,
+    fig.legend(handles, list(R0R3_COLORS) + ["base model"], loc="lower center", ncol=5, frameon=False,
                bbox_to_anchor=(0.5, 0))
     fig.tight_layout(rect=(0, 0.04, 1, 1), h_pad=0.5, w_pad=0.4)
     save(fig, path)
@@ -673,7 +673,7 @@ def angular_plane(results, out):
     d, meta = plane_points(results, group, model)
     fig, axes = plt.subplots(1, 3, figsize=(WIDTH, PLANE_HEIGHT), sharex=True, sharey=True)
     theta = float(meta["theta"])
-    plane_panel(axes[0], d, None, None, "(a) no intervention")
+    plane_panel(axes[0], d, None, None, "(a) base model")
     plane_panel(axes[1], d, d["additive_c1"], d["additive_c2"], rf"(b) additive raw, $\alpha = {float(meta['alpha']):g}$")
     plane_panel(axes[2], d, d["angular_c1"], d["angular_c2"], rf"(c) angular raw, $\theta = {theta:g}^\circ$")
     s = d["sample"]
