@@ -390,7 +390,7 @@ def deciles(results, out, c):
                 bar_style(ax)
                 ax.set_title(COHORT_NAMES[cohort])
                 if k == 0:
-                    row_label(ax, MODELS[model], "share (%)")
+                    row_label(ax, MODELS[model], "number of items (%)")
                 if r == 3:
                     ax.set_xlabel("popularity decile")
         patch_legend(fig, list(series.values()))
