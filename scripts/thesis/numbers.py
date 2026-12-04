@@ -551,6 +551,10 @@ def section_cde():
         both(S, f"D {name}: permuted < -m_u, cases", lambda f: int(better(f.neg_candidates, f.permuted).sum()), w, src)
         both(S, f"D {name}: residual is the only direction raising APLT in every case",
              lambda f: ", ".join(k for k, v in f.groupby("variant").raised.all().items() if v) or "none", x, src)
+    a4 = d[d.alpha.eq(0.4)]
+    for k in ("residual", "history", "neg_candidates", "history_catalog", "permuted", "mean_history"):
+        both(S, f"tab:controlli-direzione alpha 0.4 {k}: median replaced %",
+             lambda f: 100 * f[f.control.eq(k)].replaced_share.median(), a4, src, "{:.0f}")
     e8 = d[d.alpha.eq(0.8)]
     both(S, "D alpha 0.8: max replaced % for h_u and h_u - q", lambda f: 100 * f[f.control.isin(["history", "history_catalog"])].replaced_share.max(), e8, src, "{:.0f}")
     both(S, "D alpha 0.8: min replaced % for the residual", lambda f: 100 * f[f.control.eq("residual")].replaced_share.min(), e8, src, "{:.0f}")
@@ -571,6 +575,12 @@ def section_cde():
         both(S, f"E {name}: median APLT ratio 500 vs 200", lambda f: f"{f[500].median():.2f} vs {f[200].median():.2f}", w, src)
         both(S, f"E {name}: 500 above 200, cases", lambda f: int(better(f[500], f[200]).sum()), w, src)
         both(S, f"E {name}: cases raising APLT with 200 and with 500", lambda f: int((f[200].astype(bool) & f[500].astype(bool)).sum()), r, src)
+        for m in (200, 500):
+            both(S, f"tab:candidati-m {name} M={m}: cases raising APLT", lambda f: int(f[m].astype(bool).sum()), r, src)
+    a4 = e[e.alpha.eq(0.4)]
+    for m in (200, 500):
+        both(S, f"tab:candidati-m alpha 0.4 M={m}: median replaced %",
+             lambda f: 100 * f[f.candidates.eq(m)].replaced_share.median(), a4, src, "{:.0f}")
 
 
 # ---------------------------------------------------------------------------------------------
