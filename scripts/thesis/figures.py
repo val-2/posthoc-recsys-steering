@@ -35,6 +35,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib.font_manager import FontProperties
 from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
 import numpy as np  # noqa: E402
@@ -76,6 +77,31 @@ def styled(rc):
 
 def read(results, block, name, **kwargs):
     return pd.read_csv(Path(results) / block / name, sep="\t", **kwargs)
+
+
+def row_label(ax, name, ylabel):
+    """Y label of the first panel of a row; the row name becomes a title above the row (see layout_rows)."""
+    ax.set_ylabel(ylabel)
+    ax.row_name = name
+
+
+def layout_rows(fig, rect=(0, 0, 1, 1), h_pad=0.6, w_pad=0.4):
+    """tight_layout with room for a bold title above each row of panels, centered on the row."""
+    named = [ax for ax in fig.axes if hasattr(ax, "row_name")]
+    size = FontProperties(size=plt.rcParams["axes.titlesize"]).get_size_in_points()
+    height = 1.6 * size / (fig.get_figheight() * 72)
+    fig.tight_layout(rect=(rect[0], rect[1], rect[2], rect[3] - height), h_pad=h_pad + 2.0, w_pad=w_pad)
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    to_fig = fig.transFigure.inverted()
+    for first in named:
+        row = [ax for ax in fig.axes if ax.get_subplotspec() is not None
+               and ax.get_subplotspec().rowspan.start == first.get_subplotspec().rowspan.start]
+        top = max(ax.get_tightbbox(renderer).y1 for ax in row)
+        left, right = min(ax.get_position().x0 for ax in row), max(ax.get_position().x1 for ax in row)
+        y = to_fig.transform((0, top))[1] + 0.3 * size / (fig.get_figheight() * 72)
+        fig.text((left + right) / 2, y, first.row_name, ha="center", va="bottom", fontweight="bold",
+                 fontsize=size)
 
 
 def save(fig, path, png=False):
@@ -135,10 +161,9 @@ def tradeoff(frame, key, styles, models, path, metric="APLT", param="alpha", mar
             ax.tick_params(length=2, pad=1.5)
             ax.xaxis.set_major_locator(plt.MaxNLocator(2))
             ax.yaxis.set_major_locator(plt.MaxNLocator(4))
-            if r == 0:
-                ax.set_title(DATASETS[group])
+            ax.set_title(DATASETS[group])
             if c == 0:
-                ax.set_ylabel(f"{MODELS[model]}\n{LABEL[metric]}")
+                row_label(ax, MODELS[model], LABEL[metric])
             if r == len(models) - 1:
                 ax.set_xlabel("nDCG@10")
     handles = [Line2D([], [], **{"linestyle": "-", **s}) for s in styles.values()]
@@ -147,7 +172,7 @@ def tradeoff(frame, key, styles, models, path, metric="APLT", param="alpha", mar
     rows = int(np.ceil(len(handles) / legend_cols))
     fig.legend(handles, labels, loc="lower center", ncol=legend_cols, frameon=False, handlelength=1.8,
                columnspacing=1.0, bbox_to_anchor=(0.5, 0))
-    fig.tight_layout(rect=(0, 0.035 + 0.035 * rows, 1, 1), h_pad=0.6, w_pad=0.4)
+    layout_rows(fig, rect=(0, 0.035 + 0.035 * rows, 1, 1), h_pad=0.6, w_pad=0.4)
     save(fig, path, png=True)
 
 
@@ -167,17 +192,16 @@ def along_alpha(frame, key, styles, path, value="replaced_share", ylabel="replac
             ax.set_yticks([0, 50, 100])
             ax.grid(alpha=0.25, linewidth=0.4)
             ax.tick_params(length=2, pad=1.5)
-            if r == 0:
-                ax.set_title(DATASETS[group])
+            ax.set_title(DATASETS[group])
             if c == 0:
-                ax.set_ylabel(f"{MODELS[model]}\n{ylabel}")
+                row_label(ax, MODELS[model], ylabel)
             if r == 3:
                 ax.set_xlabel(r"$\alpha$")
     handles = [Line2D([], [], **{"linestyle": "-", **strip({0: s})[0]}) for s in styles.values()]
     labels = [s.get("label_text", n) for n, s in styles.items()]
     fig.legend(handles, labels, loc="lower center", ncol=min(len(labels), 5), frameon=False, bbox_to_anchor=(0.5, 0))
     rows = int(np.ceil(len(labels) / 5))
-    fig.tight_layout(rect=(0, 0.03 + 0.03 * rows, 1, 1), h_pad=0.5, w_pad=0.4)
+    layout_rows(fig, rect=(0, 0.03 + 0.03 * rows, 1, 1), h_pad=0.5, w_pad=0.4)
     save(fig, path, png=True)
 
 
@@ -327,12 +351,11 @@ def cohort_panels(out, name, draw, ylabel, entries):
                 ax.set_xticks(range(3))
                 ax.set_xticklabels(SHORT, rotation=30, ha="right", rotation_mode="anchor")
                 bar_style(ax)
-                if r == 0:
-                    ax.set_title(DATASETS[group])
+                ax.set_title(DATASETS[group])
                 if c == 0:
-                    ax.set_ylabel(f"{MODELS[model]}\n{ylabel}")
+                    row_label(ax, MODELS[model], ylabel)
         patch_legend(fig, entries)
-        fig.tight_layout(rect=(0, LEGEND_SPACE / PANEL_HEIGHT, 1, 1), h_pad=0.8, w_pad=0.6)
+        layout_rows(fig, rect=(0, LEGEND_SPACE / PANEL_HEIGHT, 1, 1), h_pad=0.8, w_pad=0.6)
         save(fig, out / f"{name}_{loss}.pdf")
 
 
@@ -365,14 +388,13 @@ def deciles(results, out, c):
                 ax.set_xlim(0.4, 10.6)
                 ax.set_ylim(0, 1.08 * top)
                 bar_style(ax)
-                if r == 0:
-                    ax.set_title(COHORT_NAMES[cohort])
+                ax.set_title(COHORT_NAMES[cohort])
                 if k == 0:
-                    ax.set_ylabel(f"{MODELS[model]}\nshare (%)")
+                    row_label(ax, MODELS[model], "share (%)")
                 if r == 3:
                     ax.set_xlabel("popularity decile")
         patch_legend(fig, list(series.values()))
-        fig.tight_layout(rect=(0, 0.03, 1, 1), h_pad=0.8, w_pad=0.6)
+        layout_rows(fig, rect=(0, 0.03, 1, 1), h_pad=0.8, w_pad=0.6)
         save(fig, out / f"cohorts_deciles_{FILES[group]}.pdf")
 
 
@@ -440,10 +462,9 @@ def user_shares_figure(frame, columns, path):
             ax.yaxis.set_major_locator(plt.MaxNLocator(4))
             ax.grid(axis="y", alpha=0.25, linewidth=0.4)
             ax.set_axisbelow(True)
-            if r == 0:
-                ax.set_title(DATASETS[group])
+            ax.set_title(DATASETS[group])
             if c == 0:
-                ax.set_ylabel(f"{MODELS[model]}\nusers (%)")
+                row_label(ax, MODELS[model], "users (%)")
     handles = [Patch(color=color) for _, color in columns.values()]
     handles += [Patch(facecolor="white", edgecolor="#333333", linewidth=0.6, hatch=h) for _, h in HATCHES.values()]
     labels = [name for name, _ in columns.values()] + [name for name, _ in HATCHES.values()]
@@ -451,7 +472,7 @@ def user_shares_figure(frame, columns, path):
     handles, labels = [handles[i] for i in order], [labels[i] for i in order]
     fig.legend(handles, labels, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 0),
                columnspacing=1.2, handlelength=1.6)
-    fig.tight_layout(rect=(0, SHARES_LEGEND_SPACE / SHARES_HEIGHT, 1, 1), h_pad=0.6, w_pad=0.5)
+    layout_rows(fig, rect=(0, SHARES_LEGEND_SPACE / SHARES_HEIGHT, 1, 1), h_pad=0.6, w_pad=0.5)
     save(fig, path, png=True)
 
 
@@ -524,10 +545,9 @@ def r0r3_tradeoff(curves, models, path):
             ax.tick_params(length=2, pad=1.5)
             ax.xaxis.set_major_locator(plt.MaxNLocator(2))
             ax.yaxis.set_major_locator(plt.MaxNLocator(4))
-            if r == 0:
-                ax.set_title(DATASETS[group])
+            ax.set_title(DATASETS[group])
             if c == 0:
-                ax.set_ylabel(f"{R0R3_MODELS[model]}\nAPLT@10")
+                row_label(ax, R0R3_MODELS[model], "APLT@10")
             if r == len(models) - 1:
                 ax.set_xlabel("nDCG@10")
     handles = [Line2D([], [], color=col, marker="o", markersize=2.6) for col in R0R3_COLORS.values()]
@@ -536,7 +556,7 @@ def r0r3_tradeoff(curves, models, path):
     labels = list(R0R3_COLORS) + ["base model", r"$\alpha \in \{1, 2, 4, 8\}$"]
     fig.legend(handles, labels, loc="lower center", ncol=6, frameon=False, handlelength=1.6,
                columnspacing=1.0, bbox_to_anchor=(0.5, 0))
-    fig.tight_layout(rect=(0, 0.07, 1, 1), h_pad=0.6, w_pad=0.4)
+    layout_rows(fig, rect=(0, 0.07, 1, 1), h_pad=0.6, w_pad=0.4)
     save(fig, path)
 
 
@@ -559,15 +579,14 @@ def r0r3_replaced(shares, path):
             ax.set_yticks([0, 50, 100])
             ax.grid(alpha=0.25, linewidth=0.4)
             ax.tick_params(length=2, pad=1.5)
-            if r == 0:
-                ax.set_title(DATASETS[group])
+            ax.set_title(DATASETS[group])
             if c == 0:
-                ax.set_ylabel(f"{R0R3_MODELS[model]}\nreplaced (%)")
+                row_label(ax, R0R3_MODELS[model], "replaced (%)")
             if r == 3:
                 ax.set_xlabel(r"$\alpha$")
     handles = [Line2D([], [], color=col) for col in R0R3_COLORS.values()]
     fig.legend(handles, list(R0R3_COLORS), loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, 0))
-    fig.tight_layout(rect=(0, 0.04, 1, 1), h_pad=0.5, w_pad=0.4)
+    layout_rows(fig, rect=(0, 0.04, 1, 1), h_pad=0.5, w_pad=0.4)
     save(fig, path)
 
 
@@ -595,17 +614,16 @@ def r0r3_tv(tv, path):
             ax.yaxis.set_major_locator(plt.MaxNLocator(4))
             ax.grid(alpha=0.25, linewidth=0.4)
             ax.tick_params(length=2, pad=1.5)
-            if r == 0:
-                ax.set_title(DATASETS[group])
+            ax.set_title(DATASETS[group])
             if c == 0:
-                ax.set_ylabel(f"{R0R3_MODELS[model]}\nTV")
+                row_label(ax, R0R3_MODELS[model], "TV")
             if r == 3:
                 ax.set_xlabel(r"$\alpha$")
     handles = [Line2D([], [], color=col) for col in R0R3_COLORS.values()]
     handles.append(Line2D([], [], color="black", linestyle=(0, (3, 2)), linewidth=0.6))
     fig.legend(handles, list(R0R3_COLORS) + ["base model"], loc="lower center", ncol=5, frameon=False,
                bbox_to_anchor=(0.5, 0))
-    fig.tight_layout(rect=(0, 0.04, 1, 1), h_pad=0.5, w_pad=0.4)
+    layout_rows(fig, rect=(0, 0.04, 1, 1), h_pad=0.5, w_pad=0.4)
     save(fig, path)
 
 
